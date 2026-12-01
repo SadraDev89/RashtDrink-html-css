@@ -1,0 +1,16 @@
+<svg
+    width="30"
+    height="30"
+    viewBox="0 0 30 30"
+    xmlns="http://www.w3.org/2000/svg"
+>
+    <text
+        x="15"
+        y="15"
+        text-anchor="middle"
+        dominant-baseline="central"
+        font-family="Segoe UI Symbol, sans-serif"
+        font-size="27"
+        fill="#6F4E37"
+    >❄</text>
+</svg>
